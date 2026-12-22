@@ -76,19 +76,21 @@ export const activities = {
     ]
   },
   "walking": {
-    "lastUpdated": "2026-10-19",
-    "total": {
-      "distance": 1319.09,
-      "sessions": 466,
-      "calories": 101223
-    },
+    "lastUpdated": "2026-12-22",
     "months": [
       {
+        "month": "2026-11",
+        "distance": 51.11,
+        "hours": 21.6,
+        "sessions": 25,
+        "calories": 5165
+      },
+      {
         "month": "2026-10",
-        "distance": 44.49,
-        "hours": 27.7,
-        "sessions": 24,
-        "calories": 5363
+        "distance": 70.96,
+        "hours": 35.4,
+        "sessions": 39,
+        "calories": 7757
       },
       {
         "month": "2026-09",
@@ -226,20 +228,22 @@ export const activities = {
     ]
   },
   "running": {
-    "lastUpdated": "2026-10-19",
+    "lastUpdated": "2026-12-22",
     "vo2max": 50,
-    "total": {
-      "distance": 207.05,
-      "sessions": 45,
-      "calories": 15313
-    },
     "months": [
       {
-        "month": "2026-10",
-        "distance": 10.29,
-        "hours": 1.4,
+        "month": "2026-11",
+        "distance": 11.02,
+        "hours": 1.5,
         "sessions": 1,
-        "calories": 974
+        "calories": 1035
+      },
+      {
+        "month": "2026-10",
+        "distance": 31.38,
+        "hours": 4.3,
+        "sessions": 3,
+        "calories": 2951
       },
       {
         "month": "2026-09",
@@ -292,6 +296,12 @@ export const activities = {
         "calories": 4083
       },
       {
+        "period": "Octobre 2026",
+        "distance": 31.38,
+        "sessions": 3,
+        "calories": 2951
+      },
+      {
         "period": "Mai 2021",
         "distance": 26.93,
         "sessions": 6,
@@ -305,6 +315,24 @@ export const activities = {
       }
     ],
     "sessions": [
+      {
+        "date": "2026-11-27",
+        "time": "07:21",
+        "distance": 11.02,
+        "duration": "01:27:24"
+      },
+      {
+        "date": "2026-10-29",
+        "time": "07:48",
+        "distance": 10.11,
+        "duration": "01:18:44"
+      },
+      {
+        "date": "2026-10-20",
+        "time": "07:51",
+        "distance": 10.97,
+        "duration": "01:33:30"
+      },
       {
         "date": "2026-10-01",
         "time": "07:23",
@@ -410,14 +438,15 @@ export const activities = {
     ]
   },
   "cycling": {
-    "lastUpdated": "2026-10-19",
-    "total": {
-      "distance": 523.13,
-      "hours": 42.5,
-      "sessions": 34,
-      "calories": 15732
-    },
+    "lastUpdated": "2026-12-22",
     "months": [
+      {
+        "month": "2026-11",
+        "distance": 7.12,
+        "hours": 0.57,
+        "sessions": 1,
+        "calories": 269
+      },
       {
         "month": "2026-10",
         "distance": 38.69,
@@ -469,6 +498,12 @@ export const activities = {
       }
     ],
     "sessions": [
+      {
+        "date": "2026-11-13",
+        "time": "08:22",
+        "distance": 7.12,
+        "duration": "00:33:55"
+      },
       {
         "date": "2026-10-09",
         "time": "18:51",
