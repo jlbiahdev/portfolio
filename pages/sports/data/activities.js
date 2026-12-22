@@ -76,13 +76,18 @@ export const activities = {
     ]
   },
   "walking": {
-    "lastUpdated": "2026-10-19",
+    "lastUpdated": "2026-12-22",
     "total": {
-      "distance": 1319.09,
-      "sessions": 466,
+      "distance": 1370.2,
+      "sessions": 491,
       "calories": 101223
     },
     "months": [
+      {
+        "month": "2026-11",
+        "distance": 51.11,
+        "sessions": 25
+      },
       {
         "month": "2026-10",
         "distance": 44.49,
@@ -226,14 +231,20 @@ export const activities = {
     ]
   },
   "running": {
-    "lastUpdated": "2026-10-19",
+    "lastUpdated": "2026-12-22",
     "vo2max": 50,
     "total": {
-      "distance": 207.05,
-      "sessions": 45,
+      "distance": 218.07,
+      "sessions": 46,
       "calories": 15313
     },
     "months": [
+      {
+        "month": "2026-11",
+        "distance": 11.02,
+        "hours": 1.46,
+        "sessions": 1
+      },
       {
         "month": "2026-10",
         "distance": 10.29,
@@ -305,6 +316,12 @@ export const activities = {
       }
     ],
     "sessions": [
+      {
+        "date": "2026-11-27",
+        "time": "07:21",
+        "distance": 11.02,
+        "duration": "01:27:24"
+      },
       {
         "date": "2026-10-01",
         "time": "07:23",
@@ -410,14 +427,20 @@ export const activities = {
     ]
   },
   "cycling": {
-    "lastUpdated": "2026-10-19",
+    "lastUpdated": "2026-12-22",
     "total": {
-      "distance": 523.13,
-      "hours": 42.5,
-      "sessions": 34,
+      "distance": 530.25,
+      "hours": 43.1,
+      "sessions": 35,
       "calories": 15732
     },
     "months": [
+      {
+        "month": "2026-11",
+        "distance": 7.12,
+        "hours": 0.57,
+        "sessions": 1
+      },
       {
         "month": "2026-10",
         "distance": 38.69,
@@ -469,6 +492,12 @@ export const activities = {
       }
     ],
     "sessions": [
+      {
+        "date": "2026-11-13",
+        "time": "08:22",
+        "distance": 7.12,
+        "duration": "00:33:55"
+      },
       {
         "date": "2026-10-09",
         "time": "18:51",

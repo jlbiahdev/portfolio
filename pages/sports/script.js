@@ -1,4 +1,4 @@
-import { activities } from './data/activities.js?v=20261019';
+import { activities } from './data/activities.js?v=20261222';
 
 const CHART_COLORS = {
   primary: '#135267',
