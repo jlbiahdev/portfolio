@@ -9,7 +9,7 @@ Les projets commencent souvent par une discussion avant tout code.
 
 1. **Partir de l'existant** : vérifier les outils connectés (GitHub, Vercel, Railway) et la façon dont les projets existants (ex. NSILI) font les choses avant de proposer du neuf.
 2. **Garder le périmètre simple** : challenger chaque nouvelle notion ou fonctionnalité ; décider explicitement avec Jean Luc du niveau de complexité (ex. hors connexion) avant de construire.
-3. **Code** : toujours via une branche et une PR, jamais directement sur la branche principale ; demander une revue Copilot et traiter ses retours ; c'est Jean Luc qui merge. Commits signés `Claude <noreply@anthropic.com>`.
+3. **Code** : toujours via une branche et une PR, jamais directement sur la branche principale ; c'est Jean Luc qui merge. Commits signés `Claude <noreply@anthropic.com>`.
 4. **Avant de livrer du code**, revue critique avec cette liste de contrôle :
    - droits et révocation ;
    - actions simultanées ;
@@ -18,7 +18,7 @@ Les projets commencent souvent par une discussion avant tout code.
    - plusieurs onglets / appareils ;
    - stockage plein ;
    - données personnelles dans les exports.
-5. **Regrouper les corrections** avant de redemander une revue Copilot (quota limité). Pour une revue de tout le code : base vide sans historique commun.
+5. **Revues Copilot** : ne jamais en demander sur ce dépôt.
 6. **Déploiement** : reprendre la configuration d'un projet existant (ex. NSILI sur Vercel) plutôt que réinventer.
 7. Quand Jean Luc dit qu'une configuration est faite, **la vérifier aussitôt**.
 8. **Toujours mettre la réponse à sa question dans le message final.**
