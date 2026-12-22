@@ -1,5 +1,17 @@
 import { activities } from './data/activities.js?v=20261222';
 
+// Totaux = somme des mois saisis (aucun cumul stocké à maintenir)
+const sumMonths = (months) => months.reduce((t, m) => ({
+  distance: t.distance + (m.distance || 0),
+  sessions: t.sessions + (m.sessions || 0),
+  hours: t.hours + (m.hours || 0),
+  calories: t.calories + (m.calories || 0),
+}), { distance: 0, sessions: 0, hours: 0, calories: 0 });
+
+for (const key of ['walking', 'running', 'cycling']) {
+  activities[key].total = sumMonths(activities[key].months);
+}
+
 const CHART_COLORS = {
   primary: '#135267',
   primaryLight: '#1a6e8a',
